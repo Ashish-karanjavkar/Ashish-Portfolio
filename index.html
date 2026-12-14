@@ -101,9 +101,18 @@
     details > div {
       margin-top: 1rem;
     }
+  /* Website visibility settings */
+    body[data-show-images="false"] .media-gallery,
+    body[data-enable-cv-download="false"] #cv-download {
+      display: none !important;
+    }
+    .media-gallery { flex-wrap: wrap; }
+    .media-gallery img { max-width: 200px; height: auto; }
+    body[data-enable-image-links="false"] .media-gallery a { cursor: default; }
   </style>
 </head>
-<body>
+<!-- WEBSITE SETTINGS: change true / false and commit to publish -->
+<body data-show-images="true" data-enable-image-links="false" data-enable-cv-download="false">
   <header>
     <h1 style="color: #fff;">Ashish Arun Karanjavkar</h1>
     <h2 style="color: #fff; margin: 0.5rem 0;">Planning &amp; Project Controls Manager</h2>
@@ -370,15 +379,15 @@ Crude Unit
         <div class="project">
           <h3>Turnaround Progress Dashboard</h3>
           <p>Developed a comprehensive, real-time dashboard in Power BI that consolidates critical project data across multiple departments, including Safety, Quality, Schedule, Cost, Delays, and Manpower. The dashboard is automatically updated based on pre-shutdown system configurations, with daily refreshes to ensure that all inputs are current. This tool provides detailed insights into project performance, highlighting key metrics like repair rate, absenteeism, cost overruns, and schedule adherence. It has significantly improved our ability to track and mitigate delays proactively, identify exposure risks, and drive more informed decision-making. The interactive design of the dashboard allows users to easily navigate between different sections, drilling down into specific details for each department, making it an essential tool for both real-time and future project tracking.</p>
-                     <div style="display: flex; gap: 20px;">
+                     <div class="media-gallery" style="display: flex; gap: 20px;">
     <p>
-      <a href="https://drive.google.com/file/d/1-JPuexsNwzq5ZXxZZ4KZMsFwDESRmyy_/view?usp=sharing" target="_blank">
+      <a data-image-href="https://drive.google.com/file/d/1-JPuexsNwzq5ZXxZZ4KZMsFwDESRmyy_/view?usp=sharing" target="_blank" rel="noopener noreferrer">
         <img src="https://drive.google.com/thumbnail?id=1-JPuexsNwzq5ZXxZZ4KZMsFwDESRmyy_" alt="Dashboard" style="max-width: 200px;">
       </a>
     </p>
 
     <p>
-      <a href="https://drive.google.com/file/d/1vzbT3okC4CuedAL-b-FtmExAB2wPDtD3/view?usp=sharing" target="_blank">
+      <a data-image-href="https://drive.google.com/file/d/1vzbT3okC4CuedAL-b-FtmExAB2wPDtD3/view?usp=sharing" target="_blank" rel="noopener noreferrer">
         <img src="https://drive.google.com/thumbnail?id=1vzbT3okC4CuedAL-b-FtmExAB2wPDtD3" alt="Dashboard" style="max-width: 200px;">
       </a>
     </p>
@@ -396,14 +405,14 @@ Crude Unit
           <h3>🔧Remote Schedule Updating App</h3>
           <p>Developed a cross-platform scheduling application compatible with phones, tablets, PCs, and intrinsically safe devices used on site. The app enables real-time progress approval and immediate delay capture at the activity level, automatically notifying key stakeholders. It supports seamless data import/export to Primavera P6 through CSV, eliminating manual schedule updates and enhancing turnaround responsiveness.</p>
 
-           <div style="display: flex; gap: 20px;">
+           <div class="media-gallery" style="display: flex; gap: 20px;">
     				<p>
-      					<a href="https://drive.google.com/file/d/1IebNXbPq-jinVKunfxa_O7ahHeXL85qz/view?usp=sharing" target="_blank">
+      					<a data-image-href="https://drive.google.com/file/d/1IebNXbPq-jinVKunfxa_O7ahHeXL85qz/view?usp=sharing" target="_blank" rel="noopener noreferrer">
    			      		<img src="https://drive.google.com/thumbnail?id=1IebNXbPq-jinVKunfxa_O7ahHeXL85qz" alt="Demo Video Thumbnail 1" style="max-width: 200px;">
      					</a>
     				</p>
     				<p>
-      					<a href="https://drive.google.com/file/d/1Z1QhR9pBias-IcEltAUROr3L1RL900G9/view?usp=sharing" target="_blank">
+      					<a data-image-href="https://drive.google.com/file/d/1Z1QhR9pBias-IcEltAUROr3L1RL900G9/view?usp=sharing" target="_blank" rel="noopener noreferrer">
         				<img src="https://drive.google.com/thumbnail?id=1Z1QhR9pBias-IcEltAUROr3L1RL900G9" alt="Demo Video Thumbnail 2" style="max-width: 200px;">
       					</a>
     				</p>
@@ -416,14 +425,14 @@ Crude Unit
 
 </p>
 
-           <div style="display: flex; gap: 20px;">
+           <div class="media-gallery" style="display: flex; gap: 20px;">
     				<p>
-      					<a href="https://drive.google.com/file/d/1dcW7TiPOagWQkPRyOey8BkoF6Ekb89qx/view?usp=sharing" target="_blank">
+      					<a data-image-href="https://drive.google.com/file/d/1dcW7TiPOagWQkPRyOey8BkoF6Ekb89qx/view?usp=sharing" target="_blank" rel="noopener noreferrer">
    			      		<img src="https://drive.google.com/thumbnail?id=1dcW7TiPOagWQkPRyOey8BkoF6Ekb89qx" alt="Demo Video Thumbnail 1" style="max-width: 200px;">
      					</a>
     				</p>
     				<p>
-      					<a href="https://drive.google.com/file/d/1VJkfcSNjZYYyICTkNbdc5WDWFllEKddb/view?usp=sharing" target="_blank">
+      					<a data-image-href="https://drive.google.com/file/d/1VJkfcSNjZYYyICTkNbdc5WDWFllEKddb/view?usp=sharing" target="_blank" rel="noopener noreferrer">
         				<img src="https://drive.google.com/thumbnail?id=1VJkfcSNjZYYyICTkNbdc5WDWFllEKddb" alt="Demo Video Thumbnail 2" style="max-width: 200px;">
       					</a>
     				</p>
@@ -436,25 +445,25 @@ Crude Unit
 
 </p>
 
-           <div style="display: flex; gap: 20px;">
+           <div class="media-gallery" style="display: flex; gap: 20px;">
     				<p>
-      					<a href="https://drive.google.com/file/d/1Mpqf6dIWyEQmccnQH6Rb_BEaeu9Jj-pK/view?usp=sharing" target="_blank">
+      					<a data-image-href="https://drive.google.com/file/d/1Mpqf6dIWyEQmccnQH6Rb_BEaeu9Jj-pK/view?usp=sharing" target="_blank" rel="noopener noreferrer">
    			      		<img src="https://drive.google.com/thumbnail?id=1Mpqf6dIWyEQmccnQH6Rb_BEaeu9Jj-pK" alt="Demo Video Thumbnail 1" style="max-width: 200px;">
      					</a>
     				</p>
     				<p>
-      					<a href="https://drive.google.com/file/d/1ZttY4IhoySiWEvZMuwcdz8f4VPmFVB45/view?usp=sharing" target="_blank">
+      					<a data-image-href="https://drive.google.com/file/d/1ZttY4IhoySiWEvZMuwcdz8f4VPmFVB45/view?usp=sharing" target="_blank" rel="noopener noreferrer">
         				<img src="https://drive.google.com/thumbnail?id=1ZttY4IhoySiWEvZMuwcdz8f4VPmFVB45" alt="Demo Video Thumbnail 2" style="max-width: 200px;">
       					</a>
     				</p>
     				<p>
-      					<a href="https://drive.google.com/file/d/1COuMwoX9OyntfydzMyH6kYqx8rNiApNK/view?usp=sharing" target="_blank">
+      					<a data-image-href="https://drive.google.com/file/d/1COuMwoX9OyntfydzMyH6kYqx8rNiApNK/view?usp=sharing" target="_blank" rel="noopener noreferrer">
         				<img src="https://drive.google.com/thumbnail?id=1COuMwoX9OyntfydzMyH6kYqx8rNiApNK" alt="Demo Video Thumbnail 2" style="max-width: 200px;">
       					</a>
     				</p>
 
     				<p>
-      					<a href="https://drive.google.com/file/d/1wCV2e_wT1ZwPnmPO4k-jZNi8M_fAaIo_/view?usp=sharing" target="_blank">
+      					<a data-image-href="https://drive.google.com/file/d/1wCV2e_wT1ZwPnmPO4k-jZNi8M_fAaIo_/view?usp=sharing" target="_blank" rel="noopener noreferrer">
         				<img src="https://drive.google.com/thumbnail?id=1wCV2e_wT1ZwPnmPO4k-jZNi8M_fAaIo_" alt="Demo Video Thumbnail 2" style="max-width: 200px;">
       					</a>
     				</p>
@@ -468,9 +477,9 @@ Crude Unit
           <p>Developed a dynamic Excel-based histogram tool to convert resource data from Primavera or MS Project into actionable insights. The tool allows visual manipulation of crew structures, productive vs non-productive hours, and shift patterns to calculate accurate man-hours and cost estimates. It enables scenario analysis and is especially useful for management teams who require resource insights without direct access to scheduling software.
 </p>
 
-           <div style="display: flex; gap: 20px;">
+           <div class="media-gallery" style="display: flex; gap: 20px;">
     				<p>
-      					<a href="https://drive.google.com/file/d/1qqjbFw9xCXxs78WZKxKSjrgWEBTg9_ko/view?usp=sharing" target="_blank">
+      					<a data-image-href="https://drive.google.com/file/d/1qqjbFw9xCXxs78WZKxKSjrgWEBTg9_ko/view?usp=sharing" target="_blank" rel="noopener noreferrer">
    			      		<img src="https://drive.google.com/thumbnail?id=1qqjbFw9xCXxs78WZKxKSjrgWEBTg9_ko" alt="Demo Video Thumbnail 1" style="max-width: 200px;">
      					</a>
     				</p>
@@ -482,7 +491,7 @@ Crude Unit
       </details>
     </section>
 
-    <section>
+    <section id="cv-download">
       <h2>Download My Latest CV</h2>
       <p><a href="https://drive.google.com/file/d/1uYFwphKz7VqRUHIqw9DF7jdFR7NEmcA9/view?usp=sharing" target="_blank">Click here to download</a></p>
     </section>
@@ -498,5 +507,13 @@ Crude Unit
   <footer>
     &copy; 2025 Ashish Arun Karanjavkar. All rights reserved.
   </footer>
+  <script>
+    // Enable thumbnail navigation only when explicitly configured.
+    if (document.body.dataset.enableImageLinks === "true") {
+      document.querySelectorAll("a[data-image-href]").forEach(link => {
+        link.href = link.dataset.imageHref;
+      });
+    }
+  </script>
 </body>
 </html>
